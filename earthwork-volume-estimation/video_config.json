@@ -1,0 +1,5 @@
+{
+  "video_path": "earthwork-volume-estimation/data/raw/dronesite.avi",
+  "output_folder": "earthwork-volume-estimation/data/dronesite",
+  "frame_interval": 30
+}
